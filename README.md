@@ -1,4 +1,4 @@
-# Sales-Data-Analysis-Python-
+# AI-Powered-Corporate-Data-Analyzer
 Python-based sales data analysis project featuring data cleaning, exploratory data analysis (EDA), data visualization, and actionable business insights.
 # 🤖 AI-Powered Corporate Data Analyzer | Python
 
