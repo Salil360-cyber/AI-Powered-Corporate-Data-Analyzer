@@ -2,11 +2,17 @@
 Python-based sales data analysis project featuring data cleaning, exploratory data analysis (EDA), data visualization, and actionable business insights.
 # 🤖 AI-Powered Corporate Data Analyzer | Python
 
-<p align="center">
+# 📊 Application Preview
 
-<img src="Images/Application_Home.png" width="100%">
+<img src="Master Analyzer Creation.png" width="100%">
 
-</p>
+---
+
+<img src="Analyzer Project By City Applied Visuals.png" width="100%">
+
+---
+
+<img src="Analyzer Project By State Applied Visuals.png" width="100%">
 
 # Project Overview
 
