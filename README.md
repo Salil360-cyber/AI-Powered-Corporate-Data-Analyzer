@@ -120,7 +120,7 @@ The application reduces manual reporting effort by automating business data anal
 
 It enables users to transform raw business datasets into summarized reports and visual insights within minutes, supporting faster and data-driven business decisions.
 
-# 🧠 Skills Demonstrated
+# Skills Demonstrated
 
 - Python Programming
 - Object-Oriented Programming (OOP)
@@ -146,7 +146,3 @@ Salil Gokhale
 
 Aspiring Data Analyst passionate about Business Intelligence, Python, SQL, Power BI, Tableau, Artificial Intelligence, and building data-driven business solutions.
 
-
-# ⭐ Support
-
-If you found this project useful, consider giving this repository a ⭐.
